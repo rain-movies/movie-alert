@@ -3,10 +3,13 @@
   - a new film is announced (Coming Soon).
 Runs on GitHub Actions; remembers what it saw in state.json.
 """
+import base64
 import datetime
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -48,11 +51,28 @@ def notify(title, message, slug, tags):
     if not TOPIC:
         print("NOTIFY (no topic set):", title, "|", message)
         return
-    body = json.dumps({"topic": TOPIC, "title": title, "message": message, "tags": tags,
-                       "click": SITE + slug if slug else "https://starcineplex.com/", "priority": 4}).encode()
-    req = urllib.request.Request("https://ntfy.sh/", data=body, headers={"Content-Type": "application/json"})
-    urllib.request.urlopen(req, timeout=20).read()
-    print("sent:", title)
+    # plain publish: message in the body, the rest in headers (Bangla title RFC 2047-encoded)
+    headers = {
+        "Title": "=?UTF-8?B?" + base64.b64encode(title.encode()).decode() + "?=",
+        "Tags": ",".join(tags),
+        "Click": SITE + slug if slug else "https://starcineplex.com/",
+        "Priority": "4",
+        "Content-Type": "text/plain; charset=utf-8",
+    }
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request("https://ntfy.sh/" + TOPIC, data=message.encode(), headers=headers)
+            urllib.request.urlopen(req, timeout=30).read()
+            print("sent:", title)
+            return
+        except urllib.error.HTTPError as e:
+            print("ntfy error:", e.code, e.read().decode(errors="replace"))
+            if e.code < 500:
+                raise
+        except OSError as e:
+            print("ntfy network error:", e)
+        time.sleep(5)
+    raise RuntimeError("could not reach ntfy")
 
 
 def main():
