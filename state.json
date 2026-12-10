@@ -1,0 +1,146 @@
+{
+ "movies": {
+  "avengers-doomsday": {
+   "date": "2026-12-18",
+   "formats": [
+    "2D",
+    "3D"
+   ],
+   "name": "Avengers: Doomsday",
+   "now": false
+  },
+  "avengers-endgame-encore": {
+   "date": "2026-09-25",
+   "formats": [
+    "2D",
+    "3D"
+   ],
+   "name": "Avengers Endgame: Encore",
+   "now": true
+  },
+  "children-of-blood-and-bone": {
+   "date": "2027-01-15",
+   "formats": [
+    "2D"
+   ],
+   "name": "Children of Blood and Bone",
+   "now": false
+  },
+  "chirkut": {
+   "date": "2026-10-16",
+   "formats": [
+    "2D"
+   ],
+   "name": "Chirkut",
+   "now": true
+  },
+  "clayface": {
+   "date": "2026-10-23",
+   "formats": [
+    "2D"
+   ],
+   "name": "Clayface",
+   "now": true
+  },
+  "dune-part-three": {
+   "date": "2026-12-18",
+   "formats": [
+    "2D",
+    "3D"
+   ],
+   "name": "Dune: Part Three",
+   "now": false
+  },
+  "japito-jibon": {
+   "date": "2026-11-20",
+   "formats": [
+    "2D"
+   ],
+   "name": "Japito Jibon",
+   "now": true
+  },
+  "jumanji-open-world": {
+   "date": "2026-12-25",
+   "formats": [
+    "2D",
+    "3D"
+   ],
+   "name": "Jumanji: Open World",
+   "now": false
+  },
+  "k-pop-the-debut": {
+   "date": "2027-02-26",
+   "formats": [
+    "2D"
+   ],
+   "name": "K-POP: The Debut",
+   "now": false
+  },
+  "manusher-bagan": {
+   "date": "2026-12-11",
+   "formats": [
+    "2D"
+   ],
+   "name": "Manusher Bagan",
+   "now": true
+  },
+  "narnia-the-magicians-nephew": {
+   "date": "2027-02-12",
+   "formats": [
+    "2D"
+   ],
+   "name": "Narnia: The Magician's Nephew",
+   "now": false
+  },
+  "onno-pata": {
+   "date": "2026-10-23",
+   "formats": [
+    "2D"
+   ],
+   "name": "Onno Pata",
+   "now": true
+  },
+  "resident-evil": {
+   "date": "2026-10-02",
+   "formats": [
+    "2D"
+   ],
+   "name": "Resident Evil",
+   "now": true
+  },
+  "soy": {
+   "date": "2026-11-13",
+   "formats": [
+    "2D"
+   ],
+   "name": "SOY",
+   "now": true
+  },
+  "spider-man-brand-new-day": {
+   "date": "2026-07-30",
+   "formats": [
+    "2D",
+    "3D"
+   ],
+   "name": "Spider-Man: Brand New Day",
+   "now": true
+  },
+  "the-beekeeper-2": {
+   "date": "2027-01-15",
+   "formats": [
+    "2D"
+   ],
+   "name": "The Beekeeper 2",
+   "now": false
+  },
+  "the-hunger-games-sunrise-on-the-reaping": {
+   "date": "2026-11-20",
+   "formats": [
+    "2D"
+   ],
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "now": true
+  }
+ },
+ "week": "2026-W50"
+}
