@@ -16,7 +16,7 @@ from pathlib import Path
 API = "https://api.kichole.com/catalog/api/movies?listing=active&orgId=0ab00001-0000-0000-0000-000000000001"
 SITE = "https://starcineplex.com/movies/"
 STATE = Path(__file__).with_name("state.json")
-TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+TOPIC = os.environ.get("NTFY_TOPIC", "").strip().lstrip("﻿")
 BD = datetime.timezone(datetime.timedelta(hours=6))
 MONTHS = ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"]
 
