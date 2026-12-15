@@ -43,13 +43,12 @@
    "now": true
   },
   "dune-part-three": {
-   "date": "2026-12-18",
+   "date": "2026-12-17",
    "formats": [
-    "2D",
-    "3D"
+    "2D"
    ],
    "name": "Dune: Part Three",
-   "now": false
+   "now": true
   },
   "japito-jibon": {
    "date": "2026-11-20",
