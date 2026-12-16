@@ -9,15 +9,6 @@
    "name": "Avengers: Doomsday",
    "now": false
   },
-  "avengers-endgame-encore": {
-   "date": "2026-09-25",
-   "formats": [
-    "2D",
-    "3D"
-   ],
-   "name": "Avengers Endgame: Encore",
-   "now": true
-  },
   "children-of-blood-and-bone": {
    "date": "2027-01-15",
    "formats": [
@@ -25,14 +16,6 @@
    ],
    "name": "Children of Blood and Bone",
    "now": false
-  },
-  "chirkut": {
-   "date": "2026-10-16",
-   "formats": [
-    "2D"
-   ],
-   "name": "Chirkut",
-   "now": true
   },
   "clayface": {
    "date": "2026-10-23",
@@ -90,14 +73,6 @@
    ],
    "name": "Narnia: The Magician's Nephew",
    "now": false
-  },
-  "onno-pata": {
-   "date": "2026-10-23",
-   "formats": [
-    "2D"
-   ],
-   "name": "Onno Pata",
-   "now": true
   },
   "resident-evil": {
    "date": "2026-10-02",
