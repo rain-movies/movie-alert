@@ -17,28 +17,12 @@
    "name": "Children of Blood and Bone",
    "now": false
   },
-  "clayface": {
-   "date": "2026-10-23",
-   "formats": [
-    "2D"
-   ],
-   "name": "Clayface",
-   "now": true
-  },
   "dune-part-three": {
    "date": "2026-12-17",
    "formats": [
     "2D"
    ],
    "name": "Dune: Part Three",
-   "now": true
-  },
-  "japito-jibon": {
-   "date": "2026-11-20",
-   "formats": [
-    "2D"
-   ],
-   "name": "Japito Jibon",
    "now": true
   },
   "jumanji-open-world": {
@@ -58,14 +42,6 @@
    "name": "K-POP: The Debut",
    "now": false
   },
-  "manusher-bagan": {
-   "date": "2026-12-11",
-   "formats": [
-    "2D"
-   ],
-   "name": "Manusher Bagan",
-   "now": true
-  },
   "narnia-the-magicians-nephew": {
    "date": "2027-02-12",
    "formats": [
@@ -74,31 +50,6 @@
    "name": "Narnia: The Magician's Nephew",
    "now": false
   },
-  "resident-evil": {
-   "date": "2026-10-02",
-   "formats": [
-    "2D"
-   ],
-   "name": "Resident Evil",
-   "now": true
-  },
-  "soy": {
-   "date": "2026-11-13",
-   "formats": [
-    "2D"
-   ],
-   "name": "SOY",
-   "now": true
-  },
-  "spider-man-brand-new-day": {
-   "date": "2026-07-30",
-   "formats": [
-    "2D",
-    "3D"
-   ],
-   "name": "Spider-Man: Brand New Day",
-   "now": true
-  },
   "the-beekeeper-2": {
    "date": "2027-01-15",
    "formats": [
@@ -106,14 +57,6 @@
    ],
    "name": "The Beekeeper 2",
    "now": false
-  },
-  "the-hunger-games-sunrise-on-the-reaping": {
-   "date": "2026-11-20",
-   "formats": [
-    "2D"
-   ],
-   "name": "The Hunger Games: Sunrise on the Reaping",
-   "now": true
   }
  },
  "week": "2026-W51"
